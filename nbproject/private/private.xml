@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlDiagnostico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlExamen.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlAgendaMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlCita.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminInicioSesion.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Conexion.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Cita.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminCita.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlEditarMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlExpediente.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlPanelMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlReceta.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlRegistrarMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlRegistroInterno.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Controlador/CtrlReportes.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminDiagnostico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminExamen.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminPaciente.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/AdminReceta.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Diagnostico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Examen.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Medico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Paciente.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Receta.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Modelo/Usuario.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlPanelMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlRegistrarMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlReportes.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlSolicitarExamen.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlVerExpediente.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlEditarMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/pnlAgregarDiagnostico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/RegistroInterno.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/AgendarPaciente.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/AgendaMedico.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/frmAdmin.java</file>
+            <file>file:/C:/Users/emanu/Downloads/El%20ultimo/Proyecto/Proyecto/src/Vista/Inicio.java</file>
+        </group>
+    </open-files>
+</project-private>
